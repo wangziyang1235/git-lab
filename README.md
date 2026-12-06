@@ -8,6 +8,9 @@
 - 少量原生 JavaScript（留言表单前端演示，未接入后端）
 - Git 版本管理
 
+## 仓库地址
+https://github.com/wangziyang1235/git-lab
+
 ## 目录结构
 ```
 my-website/
@@ -17,6 +20,7 @@ my-website/
 ├── images/           # 图片素材
 ├── about-me.md       # 个人简介
 ├── website-plan.md   # 网站需求规划
+├── .gitignore        # Git 忽略规则
 └── README.md         # 项目说明
 ```
 
