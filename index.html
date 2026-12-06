@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>汪自阳 - 个人网站</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== 顶部导航 ===== -->
+  <nav>
+    <div class="container nav-inner">
+      <a class="logo" href="#home">汪自阳<span>· 个人主页</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#about">关于我</a></li>
+        <li><a href="#works">作品展示</a></li>
+        <li><a href="#notes">技术笔记</a></li>
+        <li><a href="#guestbook">留言板</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== 首页 Hero ===== -->
+  <header id="home" class="container hero">
+    <img class="hero-avatar" src="images/b_6c2fd0fa1f55ae50cd754d3f8087c7cf.jpg" alt="个人头像">
+    <div class="hero-text">
+      <h1>你好，我是汪自阳</h1>
+      <p>2026 级计算机科学与技术本科 02 班 · 学号 2026116040178</p>
+      <p>正在学习 Web 前端开发与游戏开发，喜欢研究数码硬件，课余打篮球、看科幻影视。</p>
+      <div class="hero-tags">
+        <span class="tag">HTML / CSS</span>
+        <span class="tag">Git Bash</span>
+        <span class="tag">VS Code</span>
+        <span class="tag">Markdown</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== 关于我 ===== -->
+    <section id="about">
+      <h2 class="section-title">关于我</h2>
+      <div class="about-grid">
+        <div class="info-card">
+          <ul class="info-list">
+            <li><span class="info-label">姓名</span>汪自阳</li>
+            <li><span class="info-label">学号</span>2026116040178</li>
+            <li><span class="info-label">班级</span>2026级计算机科学与技术本科02班</li>
+            <li><span class="info-label">方向</span>Web 前端开发、游戏开发学习</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <ul class="info-list">
+            <li><span class="info-label">爱好</span>编程与游戏开发学习、数码硬件研究、篮球、科幻影视</li>
+            <li><span class="info-label">技能</span>Git Bash 基础命令、VS Code 插件配置、Markdown 文档编写、简单图片素材处理</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 作品展示 ===== -->
+    <section id="works">
+      <h2 class="section-title">作品展示</h2>
+      <div class="work-grid">
+        <div class="work-card">
+          <div class="work-cover">
+            <img src="images/b_6c2fd0fa1f55ae50cd754d3f8087c7cf.jpg" alt="编程练习作品">
+          </div>
+          <div class="work-body">
+            <h3>编程练习</h3>
+            <p>HTML / CSS / JavaScript 基础页面练习与 Git Bash 命令行操作记录。</p>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-cover">3D 建模作品（占位）</div>
+          <div class="work-body">
+            <h3>3D 建模</h3>
+            <p>Blender 场景与角色建模学习作品，后续补充模型截图。</p>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-cover">代码项目（占位）</div>
+          <div class="work-body">
+            <h3>代码项目</h3>
+            <p>个人网站及后续课程实践项目，代码托管在公开仓库。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 技术笔记 ===== -->
+    <section id="notes">
+      <h2 class="section-title">技术笔记</h2>
+      <div class="notes-card">
+        <ul>
+          <li>Git 三区模型：<span>工作区 → 暂存区 → 仓库，对应 add 与 commit 操作。</span></li>
+          <li>Markdown 基础语法：<span>标题、有序/无序列表、表格、代码块、任务列表。</span></li>
+          <li>Mermaid 与 LaTeX：<span>flowchart 流程图语法、行内公式与块级公式写法。</span></li>
+          <li>Nginx 静态站点部署：<span>服务器环境、文件传输、站点配置与访问验证（待补充）。</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 留言板 ===== -->
+    <section id="guestbook">
+      <h2 class="section-title">留言板</h2>
+      <form class="guest-form" id="guestForm">
+        <div class="form-item">
+          <label for="nickname">昵称</label>
+          <input type="text" id="nickname" name="nickname" placeholder="请输入你的昵称">
+        </div>
+        <div class="form-item">
+          <label for="message">留言内容</label>
+          <textarea id="message" name="message" placeholder="写下你想说的话"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">提交留言</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 汪自阳 · 学号 2026116040178 · 个人网站课程作品</p>
+  </footer>
+
+  <script>
+    document.getElementById('guestForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var nickname = document.getElementById('nickname').value.trim();
+      var message = document.getElementById('message').value.trim();
+      if (!nickname || !message) {
+        alert('请填写昵称和留言内容');
+        return;
+      }
+      alert('感谢留言，' + nickname + '！本表单为前端演示，留言未接入后端保存。');
+    });
+  </script>
+
+</body>
+</html>
